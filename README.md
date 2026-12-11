@@ -134,6 +134,7 @@
 
 | Project | Description | Links |
 |---|---|---|
+| 🧰 **Tabkit** | 550+ free browser-only tools across 13 categories — text, developer, data, design, images, PDF, files, calculators & more. Runs fully on-device, no uploads, no sign-up | [Live](https://tabkit.prahladsingh.in/) · [Repo](https://github.com/PrahladWebDev/tabkit) |
 | 🎬 **Matinee** | Personal streaming site — your own media library with a clean, modern interface | [Repo](https://github.com/PrahladWebDev/matinee) |
 | 🔐 **ShareVault** | Secure MERN file & video sharing platform — expiring links, OTP verification, admin Video Vault, automated cleanup engine | [Live](https://sharevault.prahladsingh.in/) · [Repo](https://github.com/PrahladWebDev/share-vault) |
 | 🌍 **GathaLok** | World folklore & mythology platform (Web + Android + Windows/Electron) — 500+ stories, 20+ countries, contributor workflow, badges | [Live](https://gathalok.prahladsingh.in/) · [Microsoft Store](https://apps.microsoft.com/detail/9PP0R2RCS99W) · [Play Store](https://play.google.com/store/apps/details?id=com.gathalok.app&hl=en_IN) · [Web Repo](https://github.com/PrahladWebDev/gathalok) · [Mobile](https://github.com/PrahladWebDev/gathalok-app) · [Desktop](https://github.com/PrahladWebDev/gathalok-windows-mac) |
