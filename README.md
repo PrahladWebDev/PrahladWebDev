@@ -14,6 +14,16 @@ I work at Mydocin IT Solution in Gurugram, on a large multi-tenant healthcare pl
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://chipkado.prahladsingh.in/"><img width="100%" src="./assets/shots/chipka-do.webp" alt="Screenshot of Chipka Do"></a>
+</td>
+<td width="50%" valign="top">
+<h3>Chipka Do</h3>
+<p>Share your error log without sharing your passwords. It finds keys, passwords and phone numbers before you share, and puts the main error on top.</p>
+<p><a href="https://chipkado.prahladsingh.in/"><b>Open it</b></a> &nbsp; <a href="https://github.com/PrahladWebDev/chipka-do">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://tempmail.prahladsingh.in/"><img width="100%" src="./assets/shots/dabba-mail.webp" alt="Screenshot of Dabba Mail"></a>
 <h3>Dabba Mail</h3>
 <p>Throwaway inboxes for testing sign-up emails and OTPs. It runs its own mail server, and mail shows up live.</p>
