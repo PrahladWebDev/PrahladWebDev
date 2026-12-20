@@ -14,6 +14,16 @@ I work at Mydocin IT Solution in Gurugram, on a large multi-tenant healthcare pl
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://chorpolice.prahladsingh.in/"><img width="100%" src="./assets/shots/chor-police-live.webp" alt="Screenshot of Chor Police Live"></a>
+</td>
+<td width="50%" valign="top">
+<h3>Chor Police Live</h3>
+<p>Raja Mantri Chor Sipahi with friends on a live video call. Share one link, four people join, and the Sipahi has 30 seconds to catch the Chor by watching faces.</p>
+<p><a href="https://chorpolice.prahladsingh.in/"><b>Open it</b></a> &nbsp; <a href="https://github.com/PrahladWebDev/chor-police-live">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://chipkado.prahladsingh.in/"><img width="100%" src="./assets/shots/chipka-do.webp" alt="Screenshot of Chipka Do"></a>
 </td>
 <td width="50%" valign="top">
