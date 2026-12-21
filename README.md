@@ -91,6 +91,13 @@ I work at Mydocin IT Solution in Gurugram, on a large multi-tenant healthcare pl
 <a href="https://apps.microsoft.com/detail/9N16MDZXKTQ5">Microsoft Store</a>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<img width="84" src="./assets/icons/dabba-mail.webp" alt=""><br>
+<b>Dabba Mail</b><br>Throwaway inboxes for testing<br><br>
+Google Play: coming soon
+</td>
+</tr>
 </table>
 
 </div>
