@@ -14,6 +14,16 @@ I work at Mydocin IT Solution in Gurugram, on a large multi-tenant healthcare pl
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://ansuljhi.prahladsingh.in/"><img width="100%" src="./assets/shots/ansuljhi.webp" alt="Screenshot of Ansuljhi"></a>
+</td>
+<td width="50%" valign="top">
+<h3>Ansuljhi</h3>
+<p>Unsolved mysteries from India and the world, each as a case file. Every line is marked as fact, witness, theory or speculation, and you vote on what really happened.</p>
+<p><a href="https://ansuljhi.prahladsingh.in/"><b>Open it</b></a> &nbsp; <a href="https://github.com/PrahladWebDev/ansuljhi">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://chorpolice.prahladsingh.in/"><img width="100%" src="./assets/shots/chor-police-live.webp" alt="Screenshot of Chor Police Live"></a>
 </td>
 <td width="50%" valign="top">
