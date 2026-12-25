@@ -14,6 +14,16 @@ I work at Mydocin IT Solution in Gurugram, on a large multi-tenant healthcare pl
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://pdf.prahladsingh.in/"><img width="100%" src="./assets/shots/pdf-jugaad.webp" alt="Screenshot of PDF Jugaad"></a>
+</td>
+<td width="50%" valign="top">
+<h3>PDF Jugaad</h3>
+<p>A PDF editor that never uploads your files. Edit text in Hindi or English, delete PAN and phone numbers for good, sign, and get a file under 100 KB.</p>
+<p><a href="https://pdf.prahladsingh.in/"><b>Open it</b></a> &nbsp; <a href="https://github.com/PrahladWebDev/pdf-jugaad">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://ansuljhi.prahladsingh.in/"><img width="100%" src="./assets/shots/ansuljhi.webp" alt="Screenshot of Ansuljhi"></a>
 </td>
 <td width="50%" valign="top">
