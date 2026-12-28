@@ -14,6 +14,16 @@ I work at Mydocin IT Solution in Gurugram, on a large multi-tenant healthcare pl
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://bareilly.prahladsingh.in/"><img width="100%" src="./assets/shots/bareilly-3d.webp" alt="Bareilly 3D in motion: Jhumka Tiraha, a UP Roadways bus, a train near the hills and Naini Lake"></a>
+</td>
+<td width="50%" valign="top">
+<h3>Bareilly 3D</h3>
+<p>My hometown as a 3D world in the browser, with 280,000+ houses at their real positions. Walk, drive a bus, take the train to Kathgodam, or fly over Nainital.</p>
+<p><a href="https://bareilly.prahladsingh.in/"><b>Open it</b></a> &nbsp; <a href="https://github.com/PrahladWebDev/my-hometown-bareilly">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://pdf.prahladsingh.in/"><img width="100%" src="./assets/shots/pdf-jugaad.webp" alt="Screenshot of PDF Jugaad"></a>
 </td>
 <td width="50%" valign="top">
